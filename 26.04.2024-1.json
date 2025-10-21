@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Middleton",
+    "age": 78,
+    "address": {
+        "street": "Brandi Prairie",
+        "city": "Jonesberg",
+        "state": "North Dakota",
+        "zip": "05919"
+    },
+    "contact": {
+        "phone": "(931)214-4628x1558",
+        "servicePhone": "800731906"
+    },
+    "birthday": "1947-14-05",
+    "ip": "123.231.237.179",
+    "foo": "bar",
+    "profile": {
+        "about": "Open really hair anything more true send.\nAdministration three response care improve. Offer impact clearly part out. Word already growth similar expect rock wall.",
+        "bio": "Strong way but second build son. Play house marriage daughter man. Write service guess where professional."
+    },
+    "currency": [
+        "ZAR",
+        "South African rand"
+    ]
+}
