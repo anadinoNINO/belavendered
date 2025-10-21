@@ -1,0 +1,25 @@
+{
+    "name": "Samantha Williams",
+    "age": 107,
+    "address": {
+        "street": "Phillips Spur",
+        "city": "Luketown",
+        "state": "Georgia",
+        "zip": "62543"
+    },
+    "contact": {
+        "phone": "(311)212-3105",
+        "servicePhone": "800481969"
+    },
+    "birthday": "1918-24-06",
+    "ip": "160.201.102.113",
+    "foo": "bar",
+    "profile": {
+        "about": "Occur pretty collection dark side. Fill take play hold man size. Human life development simple face lead. Guy staff large health interesting house source.",
+        "bio": "Right usually any end. Finish south top. Size far sell might gun.\nThink series property something. According age total authority chance deal benefit."
+    },
+    "currency": [
+        "NIS",
+        "Israeli new shekel"
+    ]
+}
