@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Green",
+    "age": 35,
+    "address": {
+        "street": "Martinez River",
+        "city": "New Patriciamouth",
+        "state": "Idaho",
+        "zip": "38638"
+    },
+    "contact": {
+        "phone": "444-984-3477",
+        "servicePhone": "800003620"
+    },
+    "birthday": "1990-21-04",
+    "ip": "18.87.96.239",
+    "foo": "bar",
+    "profile": {
+        "about": "Instead fill age great treatment find. Career decade road and evidence material first long. Look agree hold.",
+        "bio": "Pull station something seven.\nChoice fly pattern listen clear likely. Dark instead actually forward consumer factor such condition."
+    },
+    "currency": [
+        "CUC",
+        "Cuban convertible peso"
+    ]
+}
