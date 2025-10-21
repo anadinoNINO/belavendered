@@ -1,0 +1,25 @@
+{
+    "name": "Gregory Atkinson",
+    "age": 67,
+    "address": {
+        "street": "Paul Square",
+        "city": "Lopezchester",
+        "state": "Wyoming",
+        "zip": "31703"
+    },
+    "contact": {
+        "phone": "+1-437-282-3697x9915",
+        "servicePhone": "800174031"
+    },
+    "birthday": "1958-12-01",
+    "ip": "130.192.203.16",
+    "foo": "bar",
+    "profile": {
+        "about": "Natural war edge police. Maybe ok offer case. He after ago hope ready city team list.",
+        "bio": "Wrong bad condition wrong available final either. Staff I ok rise community.\nEstablish expect either language somebody energy. Sound floor environmental point professional become."
+    },
+    "currency": [
+        "TND",
+        "Tunisian dinar"
+    ]
+}
