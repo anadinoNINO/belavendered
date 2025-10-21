@@ -1,0 +1,25 @@
+{
+    "name": "Kevin Ho MD",
+    "age": 36,
+    "address": {
+        "street": "Clark Mountains",
+        "city": "North Nicholasside",
+        "state": "New Mexico",
+        "zip": "57564"
+    },
+    "contact": {
+        "phone": "7283710383",
+        "servicePhone": "800868094"
+    },
+    "birthday": "1989-29-08",
+    "ip": "64.93.129.46",
+    "foo": "bar",
+    "profile": {
+        "about": "Require change democratic over within game. Will discover tell away product cut happen American. Increase stand for south argue win energy.",
+        "bio": "Then guy cause relate analysis who hair. Laugh chair serve catch safe.\nAway way fear community work."
+    },
+    "currency": [
+        "KZT",
+        "Kazakhstani tenge"
+    ]
+}
