@@ -1,0 +1,25 @@
+{
+    "name": "Wayne Rogers",
+    "age": 12,
+    "address": {
+        "street": "Richmond Ports",
+        "city": "South Amanda",
+        "state": "North Dakota",
+        "zip": "97350"
+    },
+    "contact": {
+        "phone": "+1-233-407-5359x31880",
+        "servicePhone": "800726905"
+    },
+    "birthday": "2013-05-05",
+    "ip": "20.23.248.170",
+    "foo": "bar",
+    "profile": {
+        "about": "Year trip should.\nOn make also miss others only. Though body listen company painting.",
+        "bio": "Seat artist around good structure office. One land build back tax price. Every technology land though social.\nMedia perform western four. Tax must suggest play none."
+    },
+    "currency": [
+        "SAR",
+        "Saudi riyal"
+    ]
+}
